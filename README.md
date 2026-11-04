@@ -22,6 +22,9 @@
   * **Функціонал:** Оперативні сповіщення, моніторинг стану сервера, швидкі команди для адміністрації та взаємодія з гравцями у Telegram.
 * **💬 [Discord Bot Repository](https://github.com/husarovvadymv-droid/Super_Server_DS_Bot):**
   * **Функціонал:** Автоматизація міжвимірного хабу Discord, синхронізація ролей, модерація каналів та інтеграція ігрових подій.
+* **🕵️ [World Org. Repository](https://github.com/vadymhusarovv-stack/secret-organization):**
+  * **Функціонал:** Вебсайт який відноситься до ARG Організації "Таємниці Світу".
+
 
 ---
 
